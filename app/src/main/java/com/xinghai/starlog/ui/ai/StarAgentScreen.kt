@@ -1010,7 +1010,6 @@ private fun ProviderSettings(
                     { iflytekApiKey = it },
                     Modifier.fillMaxWidth(),
                     label = { Text("讯飞 API Key") },
-                    visualTransformation = PasswordVisualTransformation(),
                     singleLine = true,
                 )
                 OutlinedTextField(
@@ -1018,7 +1017,6 @@ private fun ProviderSettings(
                     { iflytekApiSecret = it },
                     Modifier.fillMaxWidth(),
                     label = { Text("讯飞 API Secret") },
-                    visualTransformation = PasswordVisualTransformation(),
                     singleLine = true,
                 )
             }
