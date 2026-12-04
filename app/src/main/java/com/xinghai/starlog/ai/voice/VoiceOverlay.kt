@@ -2,7 +2,6 @@ package com.xinghai.starlog.ai.voice
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -10,8 +9,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -93,30 +90,6 @@ fun VoiceOverlay(
             }
         }
 
-        Surface(
-            shape = RoundedCornerShape(999.dp),
-            color = Color.White.copy(alpha = 0.92f),
-            border = BorderStroke(
-                1.dp,
-                if (cancelling) Color(0x40EF4444) else Color(0x332563EB),
-            ),
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .padding(bottom = TimerBottomPadding),
-        ) {
-            Text(
-                text = when {
-                    cancelling -> "准备取消"
-                    finalizing -> "正在识别…"
-                    else -> "正在聆听"
-                },
-                color = if (cancelling) CancelInk else Wave,
-                fontSize = 12.5.sp,
-                fontWeight = FontWeight.SemiBold,
-                modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
-            )
-        }
-
         Text(
             text = when {
                 cancelling -> "松手取消"
@@ -148,7 +121,6 @@ fun VoiceOverlay(
 }
 
 private val GlowHeight = 300.dp
-private val TimerBottomPadding = 208.dp
 private val HintBottomPadding = 172.dp
 private val WaveBottomPadding = 52.dp
 
