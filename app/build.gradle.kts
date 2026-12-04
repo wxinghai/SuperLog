@@ -25,8 +25,8 @@ android {
         applicationId = "com.xinghai.superlog"
         minSdk = 34
         targetSdk = 37
-        versionCode = 6
-        versionName = "1.5"
+        versionCode = 7
+        versionName = "1.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "IFLYTEK_APP_ID", "\"${localValue("DEEPSEEK_IFLYTEK_APP_ID")}\"")
