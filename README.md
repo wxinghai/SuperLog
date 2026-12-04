@@ -68,7 +68,7 @@ Super Log 是一款原生 Android 健身记录应用：打开即见日历，在�
 - JDK 25；Gradle 会按 `gradle/gradle-daemon-jvm.properties` 自动获取匹配的 toolchain
 
 ```bash
-git clone https://github.com/<your-account>/SuperLog.git
+git clone https://github.com/wxinghai/SuperLog.git
 cd SuperLog
 
 # 指向本机 SDK（该文件已被 .gitignore 忽略）
