@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="1" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-11-29T00:31:15" hostname="localhost">
+  <testsuite name="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" tests="1" failures="0" errors="0" skipped="0" time="20.131" timestamp="2026-11-29T00:31:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="restDialogRetainsInvalidInputOnCloseAndDoesNotResetPausedTimers" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="20.131" />
+  </testsuite>
+</testsuites>

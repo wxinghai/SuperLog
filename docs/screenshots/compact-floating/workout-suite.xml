@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="7" failures="1" errors="0" skipped="0" time="0.000" timestamp="2026-11-29T00:28:42" hostname="localhost">
+  <testsuite name="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" tests="7" failures="1" errors="0" skipped="0" time="81.142" timestamp="2026-11-29T00:28:42" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="batchPickerExcludesExistingAndAddsInSelectionOrderWithOneUpdate" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="21.129" />
+    <testcase name="restDialogRetainsInvalidInputOnCloseAndDoesNotResetPausedTimers" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="11.777">
+      <failure>java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains '完成' (ignoreCase: false))
+Nodes found:
+1) Node #325 at (l=480.0, t=532.0, r=576.0, b=564.0)px
+Text = '[完成]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 7 siblings
+2) Node #464 at (l=476.0, t=387.0, r=592.0, b=467.0)px
+Focused = 'false'
+Role = 'Button'
+Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+Text = '[完成]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 4 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:401)
+	at androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)
+	at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:59)
+	at com.xinghai.starlog.ui.workout.WorkoutScreenUiTest.restDialogRetainsInvalidInputOnCloseAndDoesNotResetPausedTimers(WorkoutScreenUiTest.kt:211)
+</failure>
+    </testcase>
+    <testcase name="invalidNumericDraftSurvivesCollapseAndRestorationAndStillBlocksCompletion" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="9.785" />
+    <testcase name="firstUnfinishedExerciseExpandsAndUserExpansionSurvivesRestoration" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="6.447" />
+    <testcase name="replacingWithNumericDraftCanCancelOrExplicitlyDiscardAndUsesNewTrackingType" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="18.614" />
+    <testcase name="completedExerciseExplainsWhyReplacementIsBlocked" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="5.311" />
+    <testcase name="setRemovalLivesInOverflowAndRequiresConfirmation" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="8.079" />
+  </testsuite>
+</testsuites>

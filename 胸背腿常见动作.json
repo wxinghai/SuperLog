@@ -1,0 +1,242 @@
+[
+  {
+    "id": "chest-barbell-bench-press",
+    "name": "杠铃卧推",
+    "muscle": "胸部",
+    "equipment": "杠铃、卧推凳",
+    "instructions": "双脚稳定踩地，肩胛收紧并稳定在卧推凳上。控制杠铃下放至胸部附近，再平稳推起。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-dumbbell-bench-press",
+    "name": "哑铃卧推",
+    "muscle": "胸部",
+    "equipment": "哑铃、卧推凳",
+    "instructions": "肩胛稳定，双手位于胸部两侧。控制哑铃下放，再向上推起，避免哑铃相撞。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-incline-barbell-press",
+    "name": "上斜杠铃卧推",
+    "muscle": "胸部",
+    "equipment": "杠铃、上斜卧推凳",
+    "instructions": "调整卧推凳至轻度上斜，肩胛稳定。将杠铃控制下放至上胸附近，再平稳推起。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-incline-dumbbell-press",
+    "name": "上斜哑铃卧推",
+    "muscle": "胸部",
+    "equipment": "哑铃、上斜卧推凳",
+    "instructions": "背部贴稳凳面，哑铃从上胸两侧向上推起，再控制下放至舒适幅度。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-machine-chest-press",
+    "name": "坐姿推胸",
+    "muscle": "胸部",
+    "equipment": "推胸器械",
+    "instructions": "调整座椅，使把手大致位于胸部中部。肩背贴稳靠垫，向前推把手并控制回程。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-cable-fly",
+    "name": "绳索夹胸",
+    "muscle": "胸部",
+    "equipment": "龙门架、绳索把手",
+    "instructions": "身体稳定，肘部微屈。双手沿弧线向身体前方合拢，感受胸部发力，再控制打开。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-pec-deck-fly",
+    "name": "蝴蝶机夹胸",
+    "muscle": "胸部",
+    "equipment": "蝴蝶机",
+    "instructions": "调整座椅和靠垫，使手臂处于舒适位置。双臂向前合拢，再缓慢打开至可控幅度。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-push-up",
+    "name": "俯卧撑",
+    "muscle": "胸部",
+    "equipment": "自重",
+    "instructions": "双手略宽于肩，身体保持直线。屈肘下放至舒适深度，再推回起始位置。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-parallel-bar-dip",
+    "name": "双杠臂屈伸",
+    "muscle": "胸部",
+    "equipment": "双杠",
+    "instructions": "双手支撑双杠，身体略微前倾。控制屈肘下放，再推起回到支撑位。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "chest-dumbbell-fly",
+    "name": "哑铃飞鸟",
+    "muscle": "胸部",
+    "equipment": "哑铃、卧推凳",
+    "instructions": "平躺并稳定肩胛，双臂微屈。向两侧控制打开至舒适幅度，再沿弧线合拢。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-lat-pulldown",
+    "name": "高位下拉",
+    "muscle": "背部",
+    "equipment": "高位下拉器",
+    "instructions": "坐稳并固定大腿，肩部下沉。将横杆拉向上胸，再控制手臂伸展回到起始位置。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-pull-up",
+    "name": "引体向上",
+    "muscle": "背部",
+    "equipment": "单杠",
+    "instructions": "握住单杠并稳定身体，肩胛下沉后屈肘上拉，再控制身体下降。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-barbell-bent-over-row",
+    "name": "杠铃俯身划船",
+    "muscle": "背部",
+    "equipment": "杠铃",
+    "instructions": "髋部后移并保持躯干稳定，杠铃沿腿部方向拉向下腹，再控制下放。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-seated-cable-row",
+    "name": "坐姿绳索划船",
+    "muscle": "背部",
+    "equipment": "坐姿划船器",
+    "instructions": "坐稳并保持躯干稳定，将把手拉向腹部，肩胛向后收，再控制手臂前伸。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-one-arm-dumbbell-row",
+    "name": "单臂哑铃划船",
+    "muscle": "背部",
+    "equipment": "哑铃、训练凳",
+    "instructions": "一手一膝支撑在训练凳上，背部保持稳定。将哑铃拉向髋部，再控制下放，左右交替完成。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-chest-supported-row",
+    "name": "胸托划船",
+    "muscle": "背部",
+    "equipment": "胸托划船器",
+    "instructions": "胸部贴稳支撑垫，握住把手向身体方向拉动，再控制回到起始位置。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-straight-arm-pulldown",
+    "name": "直臂下压",
+    "muscle": "背部",
+    "equipment": "龙门架、直杆",
+    "instructions": "面对滑轮站稳，手臂微屈并保持角度。将直杆沿弧线下压至大腿前，再控制还原。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-face-pull",
+    "name": "面拉",
+    "muscle": "背部",
+    "equipment": "龙门架、绳索",
+    "instructions": "滑轮调至面部高度，双手将绳索拉向脸部两侧，肘部自然打开，再控制还原。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-deadlift",
+    "name": "传统硬拉",
+    "muscle": "背部",
+    "equipment": "杠铃",
+    "instructions": "杠铃靠近小腿，髋部后移并保持背部稳定。蹬地伸髋站起，再沿腿部控制放回地面。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "back-back-extension",
+    "name": "山羊挺身",
+    "muscle": "背部",
+    "equipment": "罗马椅",
+    "instructions": "调整支撑垫至髋部下方，保持身体稳定。以髋部为轴伸展至身体成直线，再控制下放。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-barbell-back-squat",
+    "name": "杠铃深蹲",
+    "muscle": "腿部",
+    "equipment": "杠铃、深蹲架",
+    "instructions": "杠铃稳定置于上背，双脚站距舒适。屈髋屈膝下蹲至可控深度，再蹬地站起。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-goblet-squat",
+    "name": "高脚杯深蹲",
+    "muscle": "腿部",
+    "equipment": "哑铃或壶铃",
+    "instructions": "将哑铃或壶铃置于胸前，保持躯干稳定。屈髋屈膝下蹲，再平稳站起。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-leg-press",
+    "name": "腿举",
+    "muscle": "腿部",
+    "equipment": "腿举机",
+    "instructions": "背部贴稳靠垫，双脚放在踏板上。屈膝控制踏板下降，再推回但避免膝关节锁死。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-romanian-deadlift",
+    "name": "罗马尼亚硬拉",
+    "muscle": "腿部",
+    "equipment": "杠铃或哑铃",
+    "instructions": "膝部微屈，髋部向后移动，器械贴近腿部下放。感到大腿后侧拉伸后伸髋站起。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-bulgarian-split-squat",
+    "name": "保加利亚分腿蹲",
+    "muscle": "腿部",
+    "equipment": "训练凳、自重或哑铃",
+    "instructions": "后脚置于训练凳，前脚站稳。屈膝下蹲至可控深度，再以前脚发力站起，左右交替。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-walking-lunge",
+    "name": "行走弓步",
+    "muscle": "腿部",
+    "equipment": "自重或哑铃",
+    "instructions": "向前迈步并屈膝下蹲，保持身体稳定，再以前脚蹬地向前迈出，左右交替。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-leg-extension",
+    "name": "坐姿腿屈伸",
+    "muscle": "腿部",
+    "equipment": "腿屈伸器",
+    "instructions": "调整座椅和滚垫位置，伸膝抬起小腿，再控制下放至起始位置。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-seated-leg-curl",
+    "name": "坐姿腿弯举",
+    "muscle": "腿部",
+    "equipment": "坐姿腿弯举器",
+    "instructions": "调整滚垫位置并坐稳，屈膝将滚垫向下拉，再控制回到起始位置。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-standing-calf-raise",
+    "name": "站姿提踵",
+    "muscle": "腿部",
+    "equipment": "提踵机或台阶",
+    "instructions": "前脚掌稳定支撑，脚跟缓慢下降后再向上提起，顶端短暂停留并控制动作。",
+    "trackingType": "REPS"
+  },
+  {
+    "id": "legs-hip-thrust",
+    "name": "杠铃臀推",
+    "muscle": "腿部",
+    "equipment": "杠铃、训练凳",
+    "instructions": "上背靠稳训练凳，杠铃垫好后置于髋部。伸髋抬起至躯干稳定，再控制下放。",
+    "trackingType": "REPS"
+  }
+]

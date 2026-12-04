@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="77" failures="3" errors="0" skipped="0" time="0.000" timestamp="2026-11-29T00:21:34" hostname="localhost">
+  <testsuite name="com.xinghai.starlog.ExampleInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="0.002" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="useAppContext" classname="com.xinghai.starlog.ExampleInstrumentedTest" time="0.002" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.data.CalendarPersistenceTest" tests="1" failures="0" errors="0" skipped="0" time="1.920" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="datedPlanBecomesOnePersistentRecordAndOriginalTargetsSurvive" classname="com.xinghai.starlog.data.CalendarPersistenceTest" time="1.920" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.data.RoomStarLogRepositoryTest" tests="12" failures="0" errors="0" skipped="0" time="6.880" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="databaseFailureDuringReplacementRollsBackAlreadyWrittenRows" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.292" />
+    <testcase name="allDataAndActiveTimerStateSurviveCloseAndReopen" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.402" />
+    <testcase name="invalidImportIntoUninitializedStoreDoesNotSeed" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.141" />
+    <testcase name="mainThreadCallerDoesNotExecuteTransformOnMainThread" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.248" />
+    <testcase name="deletingAllDataThroughUpdateDoesNotReseedOnReopen" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.463" />
+    <testcase name="concurrentRestExtensionsTransformLatestTimerAndPreserveIndependentPause" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="1.375" />
+    <testcase name="existingObserverReceivesOnlyCommittedCompleteSnapshots" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.242" />
+    <testcase name="emptyImportedStoreRemainsEmptyOnReopen" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.317" />
+    <testcase name="concurrentRepositoryInstancesTransformLatestCommittedState" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="2.721" />
+    <testcase name="importReplacesAllCollectionsAndRemovesOldChildRows" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.228" />
+    <testcase name="invalidImportLeavesEveryRowUnchanged" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.199" />
+    <testcase name="failedTransformsAndInvalidUpdatesRollBack" classname="com.xinghai.starlog.data.RoomStarLogRepositoryTest" time="0.252" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.data.RoomV1MigrationTest" tests="2" failures="0" errors="0" skipped="0" time="6.000" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="realV1FileMigratesAllDataAndMatchesLegacyBackupImport" classname="com.xinghai.starlog.data.RoomV1MigrationTest" time="4.197" />
+    <testcase name="editedStarterSurvivesAlongsideCustomPlans" classname="com.xinghai.starlog.data.RoomV1MigrationTest" time="1.803" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.data.RoomV2MigrationTest" tests="1" failures="0" errors="0" skipped="0" time="0.974" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="v2TimersMigrateUnpausedAndIndependentPauseSurvivesReopenAndBackup" classname="com.xinghai.starlog.data.RoomV2MigrationTest" time="0.974" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.CalendarUiTest" tests="11" failures="0" errors="0" skipped="0" time="116.175" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="activeWorkoutReplacesPlan_isReadOnly_andResumesFromAnotherDate" classname="com.xinghai.starlog.ui.CalendarUiTest" time="11.929" />
+    <testcase name="completedWorkoutReplacesPlan_usesCalendarDate_andOpensActualDetail" classname="com.xinghai.starlog.ui.CalendarUiTest" time="5.632" />
+    <testcase name="dateMenu_dismissesWithoutChanges_andSupportsMultipleEntries" classname="com.xinghai.starlog.ui.CalendarUiTest" time="18.894" />
+    <testcase name="pendingDelete_requiresConfirmation_andEmptyPlanCannotStart" classname="com.xinghai.starlog.ui.CalendarUiTest" time="12.776" />
+    <testcase name="createPlan_onSelectedDay_keepsDraftAndExerciseTargetsAcrossRestoration" classname="com.xinghai.starlog.ui.CalendarUiTest" time="24.745" />
+    <testcase name="unnamedPlanUsesSelectedDateAndNotesStayCollapsed" classname="com.xinghai.starlog.ui.CalendarUiTest" time="5.990" />
+    <testcase name="monthNavigation_selectionAndToday_surviveRestoration" classname="com.xinghai.starlog.ui.CalendarUiTest" time="5.654" />
+    <testcase name="editDate_reschedulesSamePlan_andKeepsTargets" classname="com.xinghai.starlog.ui.CalendarUiTest" time="10.766" />
+    <testcase name="deleteCompletedRecord_confirmsRestoredPlan_andRestoresIt" classname="com.xinghai.starlog.ui.CalendarUiTest" time="7.270" />
+    <testcase name="futurePlanCannotStart_butPastPlanCanStart" classname="com.xinghai.starlog.ui.CalendarUiTest" time="6.078" />
+    <testcase name="sixRowMonth_andDateActions_fitSmallPhoneWithoutScrolling" classname="com.xinghai.starlog.ui.CalendarUiTest" time="6.441" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.ExerciseArtworkUiTest" tests="4" failures="0" errors="0" skipped="0" time="11.223" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="customExerciseWithBuiltinIdDoesNotInheritUnrelatedPose" classname="com.xinghai.starlog.ui.ExerciseArtworkUiTest" time="2.711" />
+    <testcase name="unmappedExerciseRetainsMuscleIllustration" classname="com.xinghai.starlog.ui.ExerciseArtworkUiTest" time="2.315" />
+    <testcase name="packagedExerciseImagesDecodeAsStaticDrawables" classname="com.xinghai.starlog.ui.ExerciseArtworkUiTest" time="3.375" />
+    <testcase name="oldBuiltinWithNoImageUriDisplaysItsBundledPose" classname="com.xinghai.starlog.ui.ExerciseArtworkUiTest" time="2.822" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.ExerciseLibraryUiTest" tests="5" failures="0" errors="0" skipped="0" time="30.412" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="searchAndEquipmentAliasesWorkAndEmptyResultCanReset" classname="com.xinghai.starlog.ui.ExerciseLibraryUiTest" time="6.551" />
+    <testcase name="twoColumnCardsOpenDetailsAndPlusCreatesWithoutHeadings" classname="com.xinghai.starlog.ui.ExerciseLibraryUiTest" time="5.352" />
+    <testcase name="screenKeepsActualCreateAndDetailDialogsReachable" classname="com.xinghai.starlog.ui.ExerciseLibraryUiTest" time="9.564" />
+    <testcase name="splitEquipmentFilterMatchesCompositeAndClearsOnMuscleChange" classname="com.xinghai.starlog.ui.ExerciseLibraryUiTest" time="4.988" />
+    <testcase name="filtersSurviveRestoration" classname="com.xinghai.starlog.ui.ExerciseLibraryUiTest" time="3.957" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.ExerciseSelectionUiTest" tests="18" failures="0" errors="0" skipped="0" time="127.085" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="shrinkingLimitKeepsFirstTapAndZeroLimitDisablesAllChoices" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="6.082" />
+    <testcase name="catalogDeletionAndExclusionUpdatesPruneDraftPermanently" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="7.709" />
+    <testcase name="excludedCatalogIdsCannotBeSelected" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="4.545" />
+    <testcase name="savedDraftRestoresTapOrderSearchAndCategoryWithoutCommitting" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="11.320" />
+    <testcase name="cancelCommitsNothingAndReopeningHasEmptyDraft" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="5.418" />
+    <testcase name="confirmationUsesCurrentExerciseValuesAndDeduplicatesCatalogIds" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="5.465" />
+    <testcase name="detailIconDoesNotSelectAndReturningPreservesDraft" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="6.758" />
+    <testcase name="restoredDraftIsValidatedAgainstCurrentCatalogAndExclusions" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="7.790" />
+    <testcase name="finiteLimitDisablesExtraChoicesAndAllowsDeselection" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="8.388" />
+    <testcase name="removingLastSelectedExerciseDisablesConfirmation" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="4.247" />
+    <testcase name="nameMuscleAndEquipmentSearchPreserveHiddenSelections" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="8.615" />
+    <testcase name="multiSelectStagesLocallyAndConfirmsInTapOrder" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="6.398" />
+    <testcase name="muscleChipDoesNotClearDraft" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="7.586" />
+    <testcase name="togglingOffThenOnMovesExerciseToEndOfTapOrder" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="7.910" />
+    <testcase name="footerStaysVisibleAfterScrollingCatalog" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="11.580" />
+    <testcase name="rapidRepeatedConfirmAndRestorationCannotCommitTwice" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="5.788" />
+    <testcase name="singleModeReplacesChoiceAndTappingItAgainClears" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="8.027" />
+    <testcase name="emptyCatalogExplainsStateAndDisablesConfirmation" classname="com.xinghai.starlog.ui.ExerciseSelectionUiTest" time="3.459" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" tests="4" failures="2" errors="0" skipped="0" time="12.582" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="endedRestCanBeDismissed" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="2.198">
+      <failure>java.lang.AssertionError: Failed to assert the following: (Text + EditableText = [00:00])
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'workout-rest')
+However, the unmerged tree contains '1' node that matches. Are you missing `useUnmergedNode = true` in your finder?
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:262)
+	at androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:254)
+	at androidx.compose.ui.test.AssertionsKt.assertTextEquals(Assertions.kt:185)
+	at androidx.compose.ui.test.AssertionsKt.assertTextEquals$default(Assertions.kt:181)
+	at com.xinghai.starlog.ui.floating.FloatingRestTimerTest.endedRestCanBeDismissed(FloatingRestTimerTest.kt:98)
+</failure>
+    </testcase>
+    <testcase name="wholeWorkoutPauseDisablesIndependentResume" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="3.017" />
+    <testcase name="pauseExtendSkipOperateIndependentlyOfTrainingAndDoNotBlockPage" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="3.385">
+      <failure>java.lang.AssertionError: Failed to assert the following: (Text + EditableText = [01:30])
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'workout-rest')
+However, the unmerged tree contains '1' node that matches. Are you missing `useUnmergedNode = true` in your finder?
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:262)
+	at androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:254)
+	at androidx.compose.ui.test.AssertionsKt.assertTextEquals(Assertions.kt:185)
+	at androidx.compose.ui.test.AssertionsKt.assertTextEquals$default(Assertions.kt:181)
+	at com.xinghai.starlog.ui.floating.FloatingRestTimerTest.pauseExtendSkipOperateIndependentlyOfTrainingAndDoNotBlockPage(FloatingRestTimerTest.kt:52)
+</failure>
+    </testcase>
+    <testcase name="draggingSnapsToBothEdgesAndSurvivesRecreation" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="3.982" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.workout.WorkoutEditorTest" tests="11" failures="0" errors="0" skipped="0" time="0.330" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="restEditsAffectNextCompletionWithoutChangingTheActiveDeadline" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.160" />
+    <testcase name="completionRejectsEmptyInvalidAndNonfiniteInputsWithoutStartingRest" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.026" />
+    <testcase name="rapidMovesUseLatestNeighborsAndKeepDraftsAndTimersThroughRebase" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.017" />
+    <testcase name="sequentialCommitsSurviveEarlierAcknowledgementsWithoutEmittingMoreUpdates" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.023" />
+    <testcase name="batchAddExcludesExistingExercisesAndReplaysWithTheSameIdsAndOrder" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.012" />
+    <testcase name="pauseBlocksCompletionAndResumePreservesRemainingRestAcrossMultiplePauses" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.017" />
+    <testcase name="draftsStayLocalAndCommitValidFieldsWhilePreservingInvalidInputForCorrection" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.013" />
+    <testcase name="completedRecordsBlockReplacementEvenWhenCompletionArrivesDuringRebase" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.016" />
+    <testcase name="replacementRejectsDuplicatesAndMissingSlotsWithoutDiscardingDrafts" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.013" />
+    <testcase name="replacementRequiresExplicitDraftDiscardAndResetsTrackingWithoutMovingTheSlot" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.014" />
+    <testcase name="rebasingPendingCompletionPauseAndRemovalDoesNotRepeatTheirEffects" classname="com.xinghai.starlog.ui.workout.WorkoutEditorTest" time="0.019" />
+  </testsuite>
+  <testsuite name="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" tests="7" failures="1" errors="0" skipped="0" time="59.095" timestamp="2026-11-29T00:21:34" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="batchPickerExcludesExistingAndAddsInSelectionOrderWithOneUpdate" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="7.845" />
+    <testcase name="restDialogRetainsInvalidInputOnCloseAndDoesNotResetPausedTimers" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="6.431">
+      <failure>java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains '完成' (ignoreCase: false))
+Nodes found:
+1) Node #9833 at (l=480.0, t=532.0, r=576.0, b=564.0)px
+Text = '[完成]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 7 siblings
+2) Node #9972 at (l=476.0, t=387.0, r=592.0, b=467.0)px
+Focused = 'false'
+Role = 'Button'
+Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+Text = '[完成]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 4 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:401)
+	at androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)
+	at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:59)
+	at com.xinghai.starlog.ui.workout.WorkoutScreenUiTest.restDialogRetainsInvalidInputOnCloseAndDoesNotResetPausedTimers(WorkoutScreenUiTest.kt:211)
+</failure>
+    </testcase>
+    <testcase name="invalidNumericDraftSurvivesCollapseAndRestorationAndStillBlocksCompletion" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="8.026" />
+    <testcase name="firstUnfinishedExerciseExpandsAndUserExpansionSurvivesRestoration" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="5.620" />
+    <testcase name="replacingWithNumericDraftCanCancelOrExplicitlyDiscardAndUsesNewTrackingType" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="17.201" />
+    <testcase name="completedExerciseExplainsWhyReplacementIsBlocked" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="6.408" />
+    <testcase name="setRemovalLivesInOverflowAndRequiresConfirmation" classname="com.xinghai.starlog.ui.workout.WorkoutScreenUiTest" time="7.564" />
+  </testsuite>
+</testsuites>

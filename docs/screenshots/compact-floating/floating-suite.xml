@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="5" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-11-29T00:25:21" hostname="localhost">
+  <testsuite name="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" tests="5" failures="0" errors="0" skipped="0" time="30.469" timestamp="2026-11-29T00:25:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="endedRestCanBeDismissed" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="11.750" />
+    <testcase name="wholeWorkoutPauseDisablesIndependentResume" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="4.995" />
+    <testcase name="pauseExtendSkipOperateIndependentlyOfTrainingAndDoNotBlockPage" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="5.821" />
+    <testcase name="largeFontPanelStaysInsideSmallViewport" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="3.401" />
+    <testcase name="draggingSnapsToBothEdgesAndSurvivesRecreation" classname="com.xinghai.starlog.ui.floating.FloatingRestTimerTest" time="4.502" />
+  </testsuite>
+</testsuites>

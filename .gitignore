@@ -1,0 +1,29 @@
+# Android / Gradle
+*.iml
+.gradle
+local.properties
+/local.properties
+/.idea/
+.kotlin/
+/build
+/app/build/
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+
+# 签名材料与密钥：只在本地保存，绝不提交
+/.signing/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# 构建产物与分发包（请通过 GitHub Releases 发布）
+*.apk
+*.aab
+/artifacts/
+
+# 第三方应用截图素材，仅用于本地设计参考，不随仓库分发
+/docs/reference/**/*.jpg
+/docs/reference/**/*.png
