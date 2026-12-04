@@ -174,23 +174,19 @@ class VoiceInputController(
         }
     }
 
-    /** 录制计时，兼作 60 秒上限。 */
+    /**
+     * 60 秒上限看门狗，只做时长截断，不再往界面推秒数——
+     * 浮层不显示录制时间，避免每秒无谓地重组一次。
+     */
     private fun startTicker() {
         tickerJob?.cancel()
         tickerJob = scope.launch {
             while (isRecording) {
-                val elapsedMs = now() - startedAt
-                if (elapsedMs >= MAX_RECORD_MS) {
+                if (now() - startedAt >= MAX_RECORD_MS) {
                     speech.stop()
                     _state.value = _state.value?.let { VoiceSessionReducer.finalizing(it) }
                     armFinalizeTimeout()
                     break
-                }
-                val seconds = (elapsedMs / 1000L).toInt().coerceAtLeast(0)
-                _state.value?.let { current ->
-                    if (current.phase != VoicePhase.Finalizing && current.elapsedSeconds != seconds) {
-                        _state.value = current.copy(elapsedSeconds = seconds)
-                    }
                 }
                 delay(TICK_MS)
             }

@@ -93,9 +93,6 @@ fun VoiceOverlay(
             }
         }
 
-        val minutes = state.elapsedSeconds / 60
-        val seconds = state.elapsedSeconds % 60
-        val timeText = "%02d:%02d".format(minutes, seconds)
         Surface(
             shape = RoundedCornerShape(999.dp),
             color = Color.White.copy(alpha = 0.92f),
@@ -111,7 +108,7 @@ fun VoiceOverlay(
                 text = when {
                     cancelling -> "准备取消"
                     finalizing -> "正在识别…"
-                    else -> "$timeText · 正在聆听"
+                    else -> "正在聆听"
                 },
                 color = if (cancelling) CancelInk else Wave,
                 fontSize = 12.5.sp,

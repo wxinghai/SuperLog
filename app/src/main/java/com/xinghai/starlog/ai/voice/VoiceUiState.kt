@@ -13,8 +13,6 @@ data class VoiceUiState(
     val spotX: Float = 0.5f,
     /** 内层光斑的纵向位置，0..1。 */
     val spotY: Float = 1f,
-    /** 已录制秒数。 */
-    val elapsedSeconds: Int = 0,
 )
 
 /**
